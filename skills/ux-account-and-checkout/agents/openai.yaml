@@ -1,0 +1,3 @@
+interface:
+  display_name: "Account and Checkout"
+  short_description: "Design account, purchase, and multi-step recovery flows"

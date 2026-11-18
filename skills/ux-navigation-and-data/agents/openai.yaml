@@ -1,0 +1,3 @@
+interface:
+  display_name: "Navigation and Data"
+  short_description: "Help people find a record and return to their place"

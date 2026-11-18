@@ -3,6 +3,17 @@
   "notGrouped": "bottom",
   "groupings": [
     {
+      "title": "Interface design",
+      "description": "Design how people enter data, find records, act on content, and resume interrupted work.",
+      "skills": [
+        "ux-form-controls",
+        "ux-navigation-and-data",
+        "ux-content-feedback",
+        "ux-account-and-checkout",
+        "ux-ai-interaction"
+      ]
+    },
+    {
       "title": "What comes next",
       "description": "Find the next worthwhile investment across a project and its audience.",
       "skills": ["what-else"]

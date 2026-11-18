@@ -1,0 +1,3 @@
+interface:
+  display_name: "Content and Feedback"
+  short_description: "Specify what happens when someone acts on an item"

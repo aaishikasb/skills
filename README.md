@@ -2,9 +2,9 @@
 
 [![skills.sh](https://skills.sh/b/aaishikasb/skills)](https://skills.sh/aaishikasb/skills)
 
-Agent skills for the work between a product and the developers trying to use it: quickstarts, technical articles, tutorials, workshops, talks, and community feedback.
+Agent skills for the work between a product and the developers trying to use it, from interface design and quickstarts to tutorials, workshops, talks, and community feedback.
 
-These thirteen skills give your agent a specific job and a concrete deliverable: fixes to a quickstart, an article brief, a tutorial draft, or issues backed by developer reports.
+Give your agent a specific job, such as finding where a checkout loses user input, fixing a quickstart, drafting a tutorial, or turning developer reports into issues.
 
 *The collection also includes specialist tools for edge AI, hardware, and robotics.*
 
@@ -23,6 +23,20 @@ Choose your agent in the installer, open the project you want reviewed, and ask:
 You get findings tied to the developer's path: what blocks progress, what causes a detour, and what needs a clearer explanation. The review distinguishes steps it ran from gaps found by reading the source.
 
 ## What these skills help you ship
+
+### Interface design
+
+Choose a skill by the question you need answered. Give it a screen, a prototype, or a description of the task, along with a realistic example of what someone is trying to do.
+
+| Skill | Use it when | What you get |
+| --- | --- | --- |
+| [ux-form-controls](skills/ux-form-controls/SKILL.md) | How should a person enter this value? | A control choice and a sample submission to check after saving and reopening |
+| [ux-navigation-and-data](skills/ux-navigation-and-data/SKILL.md) | How will someone find the right record and get back to it? | A route and display that support the actual lookup or comparison |
+| [ux-content-feedback](skills/ux-content-feedback/SKILL.md) | What should happen after someone opens, changes, or shares an item? | The control label, response, and place to resume |
+| [ux-account-and-checkout](skills/ux-account-and-checkout/SKILL.md) | What happens to an unfinished sign-in, account edit, purchase, or multi-step task? | Step navigation, recoverable drafts, and the next action supported by the confirmed state |
+| [ux-ai-interaction](skills/ux-ai-interaction/SKILL.md) | What happens to the person's draft and answer when a generation changes or stops? | Behavior for making, interrupting, and revising one request |
+
+> Use ux-form-controls to review our parts request form. A technician scans a bin label, chooses between two parts with the same name, and attaches a photo. Show what should survive if the photo is rejected.
 
 ### What comes next
 
@@ -92,7 +106,7 @@ npx skills add aaishikasb/skills --list
 npx skills add aaishikasb/skills
 ```
 
-Use `--agent codex` or `--agent claude-code` to select an agent directly. Add `--global` for a user-wide installation. To install all thirteen for Codex in the current project:
+Use `--agent codex` or `--agent claude-code` to select an agent directly. Add `--global` for a user-wide installation. To install the full collection for Codex in the current project:
 
 ```sh
 npx skills add aaishikasb/skills --skill '*' --agent codex

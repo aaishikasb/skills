@@ -1,6 +1,6 @@
 # Project context
 
-Standalone agent skills for developer relations, education, edge AI, hardware, robotics, and cross-domain project review. Deliverables live in `skills/<name>/SKILL.md`; metadata and references stay inside that skill's folder. There is no application build or runtime dependency manifest.
+Standalone agent skills for interface design, developer relations, education, edge AI, hardware, robotics, and cross-domain project review. Deliverables live in `skills/<name>/SKILL.md`; metadata and references stay inside that skill's folder. There is no application build or runtime dependency manifest.
 
 Use Node.js 22.20+ with npm for the skills CLI. Check local discovery with `npx skills add . --list`. For an installation check, run `npx skills add /absolute/path/to/this/repository --skill <name>` from a disposable project. Publishing and remote discovery are separate from local installation.
 

@@ -1,0 +1,3 @@
+interface:
+  display_name: "AI Interaction"
+  short_description: "Keep drafts and answers intact across generation attempts"
