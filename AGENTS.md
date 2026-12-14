@@ -9,3 +9,5 @@ Keep each skill independently installable, with MIT frontmatter, a `LICENSE.txt`
 When adding or renaming a skill, update the [README catalog](README.md) and [skills.sh grouping](skills.sh.json). Check metadata, local links, and a realistic request before shipping changes; distinguish source inspection from execution or physical verification.
 
 Keep the repository lean: installable skills and concise usage documentation. Keep experiment outputs, benchmark archives, and evaluation infrastructure out of the repository.
+
+Run `ruby .github/check-skills.rb` from the root to check the catalog, metadata, licenses and bundled links. CI uses the same command with Ruby’s standard library.
